@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Research &amp; Publications | Muhammad Yaseen Khan, PharmD</title>
+  <meta name="description" content="Peer-reviewed publications, research interests in in silico drug discovery, targeted drug delivery, and nanoformulations, plus academic and pharmaceutical QC background of Muhammad Yaseen Khan." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <header id="site-header"></header>
+
+  <main>
+    <!-- Page Hero -->
+    <section class="page-hero">
+      <div class="container">
+        <span class="eyebrow">Academic Portfolio</span>
+        <h1>Research &amp; Publications</h1>
+        <p class="lead">
+          Focused on <strong>in silico drug discovery</strong>, <strong>targeted drug delivery (TDD)</strong>,
+          and <strong>nanoformulations</strong>. Preparing applications for Fall 2028 U.S. PhD programs in
+          Computational Pharmacology and Pharmaceutical Sciences.
+        </p>
+        <div class="btn-group">
+          <a data-link="cvPath" href="CV.pdf" target="_blank" rel="noopener" class="btn btn-primary">Download Academic CV (PDF)</a>
+          <a data-link="googleScholar" href="#" target="_blank" rel="noopener" class="btn btn-secondary">Google Scholar Profile</a>
+          <a data-link="orcid" href="#" target="_blank" rel="noopener" class="btn btn-secondary">ORCID</a>
+          <a data-link="github" href="#" target="_blank" rel="noopener" class="btn btn-secondary">GitHub Repositories</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Research Interests -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Core Focus Areas</span>
+            <h2>Research Interests</h2>
+          </div>
+        </div>
+        <div class="grid-3">
+          <article class="card">
+            <h3>In Silico Drug Discovery</h3>
+            <p>
+              Structure- and ligand-based virtual screening, physicochemical property profiling,
+              and mechanistic pharmacology analysis to accelerate early-stage candidate selection.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Targeted Drug Delivery (TDD)</h3>
+            <p>
+              Rational delivery strategies for therapeutic peptides and oncology agents, addressing
+              bioavailability barriers, oral versus parenteral persistence, and site-specific targeting.
+            </p>
+          </article>
+          <article class="card">
+            <h3>Nanoformulations &amp; QC</h3>
+            <p>
+              Nanocarrier formulation science complemented by hands-on analytical quality control
+              and stability testing using HPLC and UV-Vis spectrophotometry under GLP/GMP standards.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Interactive Publications Explorer -->
+    <section class="section" id="publications">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Peer-Reviewed Record</span>
+            <h2>Publications &amp; Citation Exporter</h2>
+            <p>Filter by research area or export formatted APA, Vancouver, and BibTeX citations in one click.</p>
+          </div>
+        </div>
+
+        <div class="filter-bar">
+          <input
+            type="search"
+            id="pub-search"
+            class="search-input"
+            placeholder="Search by title, journal, or co-author..."
+            aria-label="Search publications"
+          />
+          <div class="filter-pills" role="group" aria-label="Filter publications by topic">
+            <button class="pill-btn active" data-filter="all">All (3)</button>
+            <button class="pill-btn" data-filter="peptides">Peptides &amp; Biologics</button>
+            <button class="pill-btn" data-filter="oncology">Oncology</button>
+            <button class="pill-btn" data-filter="first-author">First Author</button>
+          </div>
+        </div>
+
+        <div id="publications-container" class="pub-list"></div>
+      </div>
+    </section>
+
+    <!-- Academic & Laboratory Background -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Training &amp; Laboratory Practice</span>
+            <h2>Education &amp; Pharmaceutical Experience</h2>
+          </div>
+        </div>
+
+        <div class="timeline">
+          <article class="timeline-item">
+            <div class="timeline-header">
+              <h3>Doctor of Pharmacy (PharmD)</h3>
+              <span class="timeline-date">Qurtuba University</span>
+            </div>
+            <div class="timeline-org">Qurtuba University of Science &amp; Information Technology &middot; Khyber Pakhtunkhwa, Pakistan</div>
+            <p>
+              Coursework and research focused on pharmaceutics, medicinal chemistry, pharmacology,
+              clinical therapeutics, and drug delivery systems. Active research collaborations with
+              Dr. Touseef Nawaz and Dr. Muhammad Sajid Hamid Akash.
+            </p>
+          </article>
+
+          <article class="timeline-item">
+            <div class="timeline-header">
+              <h3>Quality Control &amp; Production Intern</h3>
+              <span class="timeline-date">Jul 2026 &ndash; Aug 2026</span>
+            </div>
+            <div class="timeline-org">Medicraft Pharmaceuticals Private Limited &middot; Peshawar, Pakistan (On-site)</div>
+            <ul class="clean-list">
+              <li>Conducted quality control and stability testing using HPLC and UV-Vis spectrophotometry on raw materials and finished pharmaceutical products.</li>
+              <li>Documented analytical runs and batch evaluations in alignment with GLP and GMP quality assurance protocols.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/components.js"></script>
+  <script>
+    const PUBLICATIONS = [
+      {
+        id: "pub-peptides-2026",
+        title: "Pharmaceutical Peptides: From Synthesis and Mechanistic Pharmacology to Future Biologic Therapeutics",
+        authorsHtml: "<strong>M. Yaseen Khan</strong>, T. Nawaz, M.S.H. Akash, A. Amin",
+        journal: "Pharmaceuticals",
+        details: "19(6), 811",
+        year: 2026,
+        role: "First Author",
+        badges: ["First Author", "Q1 Journal", "Peptide Therapeutics"],
+        tags: ["peptides", "first-author"],
+        doiUrl: "", // Optional: add full https://doi.org/... link here
+        apa: "Khan, M. Y., Nawaz, T., Akash, M. S. H., & Amin, A. (2026). Pharmaceutical peptides: From synthesis and mechanistic pharmacology to future biologic therapeutics. Pharmaceuticals, 19(6), 811.",
+        vancouver: "Khan MY, Nawaz T, Akash MSH, Amin A. Pharmaceutical peptides: from synthesis and mechanistic pharmacology to future biologic therapeutics. Pharmaceuticals. 2026;19(6):811.",
+        bibtex: `@article{khan2026peptides,
+  title={Pharmaceutical Peptides: From Synthesis and Mechanistic Pharmacology to Future Biologic Therapeutics},
+  author={Khan, Muhammad Yaseen and Nawaz, Touseef and Akash, Muhammad Sajid Hamid and Amin, A.},
+  journal={Pharmaceuticals},
+  volume={19},
+  number={6},
+  pages={811},
+  year={2026}
+}`
+      },
+      {
+        id: "pub-relugolix-2026",
+        title: "Oral ADT Adherence and Persistence: A Narrative Review of Indirect Evidence on Relugolix vs. Injectable Therapies",
+        authorsHtml: "<strong>M.Y. Khan</strong>, I. Khattak, A.A. Ahmad, T. Nawaz",
+        journal: "Clinical Genitourinary Cancer",
+        details: "102726",
+        year: 2026,
+        role: "First Author",
+        badges: ["First Author", "Clinical Oncology", "Narrative Review"],
+        tags: ["oncology", "first-author"],
+        doiUrl: "",
+        apa: "Khan, M. Y., Khattak, I., Ahmad, A. A., & Nawaz, T. (2026). Oral ADT adherence and persistence: A narrative review of indirect evidence on relugolix vs. injectable therapies. Clinical Genitourinary Cancer, 102726.",
+        vancouver: "Khan MY, Khattak I, Ahmad AA, Nawaz T. Oral ADT adherence and persistence: a narrative review of indirect evidence on relugolix vs. injectable therapies. Clin Genitourin Cancer. 2026:102726.",
+        bibtex: `@article{khan2026relugolix,
+  title={Oral ADT Adherence and Persistence: A Narrative Review of Indirect Evidence on Relugolix vs. Injectable Therapies},
+  author={Khan, Muhammad Yaseen and Khattak, I. and Ahmad, A. A. and Nawaz, Touseef},
+  journal={Clinical Genitourinary Cancer},
+  pages={102726},
+  year={2026}
+}`
+      },
+      {
+        id: "pub-acriflavine-2026",
+        title: "Pathway-specific mechanisms, therapeutic applications, and toxicodynamic profile of acriflavine in cancer: a comprehensive review",
+        authorsHtml: "T. Nawaz, <strong>M.Y. Khan</strong>, A. Amin",
+        journal: "Naunyn-Schmiedeberg's Archives of Pharmacology",
+        details: "1–21",
+        year: 2026,
+        role: "Co-Author",
+        badges: ["Co-Author", "Cancer Pharmacology", "Comprehensive Review"],
+        tags: ["oncology"],
+        doiUrl: "",
+        apa: "Nawaz, T., Khan, M. Y., & Amin, A. (2026). Pathway-specific mechanisms, therapeutic applications, and toxicodynamic profile of acriflavine in cancer: A comprehensive review. Naunyn-Schmiedeberg's Archives of Pharmacology, 1-21.",
+        vancouver: "Nawaz T, Khan MY, Amin A. Pathway-specific mechanisms, therapeutic applications, and toxicodynamic profile of acriflavine in cancer: a comprehensive review. Naunyn Schmiedebergs Arch Pharmacol. 2026:1-21.",
+        bibtex: `@article{nawaz2026acriflavine,
+  title={Pathway-specific mechanisms, therapeutic applications, and toxicodynamic profile of acriflavine in cancer: a comprehensive review},
+  author={Nawaz, Touseef and Khan, Muhammad Yaseen and Amin, A.},
+  journal={Naunyn-Schmiedeberg's Archives of Pharmacology},
+  pages={1--21},
+  year={2026}
+}`
+      }
+    ];
+
+    let activeFilter = "all";
+    let searchQuery = "";
+    const openCitations = {};
+
+    function renderPublications() {
+      const container = document.getElementById("publications-container");
+      const q = searchQuery.trim().toLowerCase();
+
+      const filtered = PUBLICATIONS.filter((pub) => {
+        const matchesTag = activeFilter === "all" || pub.tags.includes(activeFilter);
+        const matchesQuery =
+          !q ||
+          pub.title.toLowerCase().includes(q) ||
+          pub.journal.toLowerCase().includes(q) ||
+          pub.authorsHtml.toLowerCase().includes(q);
+        return matchesTag && matchesQuery;
+      });
+
+      if (!filtered.length) {
+        container.innerHTML = `<div class="card card-subtle"><p>No publications match your current filter.</p></div>`;
+        return;
+      }
+
+      container.innerHTML = filtered
+        .map((pub) => {
+          const activeStyle = openCitations[pub.id] || null;
+          const citationText = activeStyle ? pub[activeStyle] : "";
+          const badgesHtml = pub.badges
+            .map((b, idx) => `<span class="tag ${idx === 0 ? "tag-navy" : idx === 1 ? "tag-teal" : ""}">${b}</span>`)
+            .join("");
+
+          const doiBtn = pub.doiUrl
+            ? `<a href="${pub.doiUrl}" target="_blank" rel="noopener" class="btn btn-primary btn-sm">Publisher / DOI</a>`
+            : "";
+
+          return `
+            <article class="pub-card">
+              <div class="pub-meta-top">${badgesHtml}<span class="tag">${pub.year}</span></div>
+              <h3 class="pub-title">${pub.title}</h3>
+              <p class="pub-authors">${pub.authorsHtml}</p>
+              <p class="pub-journal"><em>${pub.journal}</em>, ${pub.details} (${pub.year})</p>
+              <div class="pub-actions">
+                ${doiBtn}
+                <button class="btn btn-secondary btn-sm" onclick="toggleCitation('${pub.id}', 'apa')">APA</button>
+                <button class="btn btn-secondary btn-sm" onclick="toggleCitation('${pub.id}', 'vancouver')">Vancouver</button>
+                <button class="btn btn-secondary btn-sm" onclick="toggleCitation('${pub.id}', 'bibtex')">BibTeX</button>
+              </div>
+              <div class="citation-box ${activeStyle ? "open" : ""}" id="cite-${pub.id}">
+                <pre>${citationText}</pre>
+                <button class="btn btn-primary btn-sm" onclick="copyCitation('${pub.id}')">Copy ${activeStyle ? activeStyle.toUpperCase() : ""}</button>
+              </div>
+            </article>
+          `;
+        })
+        .join("");
+    }
+
+    window.toggleCitation = function (id, format) {
+      openCitations[id] = openCitations[id] === format ? null : format;
+      renderPublications();
+    };
+
+    window.copyCitation = function (id) {
+      const pub = PUBLICATIONS.find((p) => p.id === id);
+      const format = openCitations[id];
+      if (pub && format) {
+        window.copyText(pub[format], `${format.toUpperCase()} citation copied.`);
+      }
+    };
+
+    document.getElementById("pub-search").addEventListener("input", (e) => {
+      searchQuery = e.target.value;
+      renderPublications();
+    });
+
+    document.querySelectorAll(".pill-btn").forEach((btn) => {
+      btn.addEventListener("click", () => {
+        document.querySelectorAll(".pill-btn").forEach((b) => b.classList.remove("active"));
+        btn.classList.add("active");
+        activeFilter = btn.getAttribute("data-filter");
+        renderPublications();
+      });
+    });
+
+    renderPublications();
+  </script>
+</body>
+</html>

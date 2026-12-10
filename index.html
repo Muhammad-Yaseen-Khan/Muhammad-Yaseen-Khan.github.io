@@ -3,258 +3,210 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Muhammad Yaseen Khan | Pharmaceutical Sciences & In Silico Drug Discovery</title>
-  <meta name="description" content="Academic webpage of Muhammad Yaseen Khan, pharmaceutical researcher focusing on In Silico Drug Discovery, Targeted Drug Delivery, and Nanoformulations." />
-  <style>
-    :root {
-      --bg: #ffffff;
-      --surface: #f8fafc;
-      --text: #0f172a;
-      --muted: #475569;
-      --accent: #1d4ed8;
-      --border: #e2e8f0;
-    }
-
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-
-    body {
-      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Inter, Helvetica, Arial, sans-serif;
-      background: var(--bg);
-      color: var(--text);
-      line-height: 1.65;
-      max-width: 860px;
-      margin: 0 auto;
-      padding: 48px 24px 80px;
-    }
-
-    a { color: var(--accent); text-decoration: none; }
-    a:hover { text-decoration: underline; }
-
-    header {
-      display: flex;
-      gap: 28px;
-      align-items: center;
-      padding-bottom: 32px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    .avatar {
-      width: 132px;
-      height: 132px;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 2px solid var(--border);
-      flex-shrink: 0;
-      background: var(--surface);
-    }
-
-    .header-info h1 {
-      font-size: 2rem;
-      font-weight: 700;
-      letter-spacing: -0.02em;
-      line-height: 1.2;
-    }
-
-    .subtitle {
-      color: var(--muted);
-      font-size: 1.02rem;
-      margin-top: 6px;
-    }
-
-    .links {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 16px;
-    }
-
-    .links a {
-      font-size: 0.9rem;
-      font-weight: 500;
-      padding: 6px 12px;
-      border: 1px solid var(--border);
-      border-radius: 6px;
-      color: var(--text);
-      background: var(--surface);
-      transition: border-color 0.15s ease, color 0.15s ease;
-    }
-
-    .links a:hover {
-      border-color: var(--accent);
-      color: var(--accent);
-      text-decoration: none;
-    }
-
-    section {
-      margin-top: 40px;
-    }
-
-    h2 {
-      font-size: 1.25rem;
-      font-weight: 700;
-      margin-bottom: 14px;
-      padding-bottom: 6px;
-      border-bottom: 1px solid var(--border);
-    }
-
-    p { margin-bottom: 12px; color: #1e293b; }
-
-    .tags {
-      display: flex;
-      flex-wrap: wrap;
-      gap: 10px;
-      margin-top: 8px;
-    }
-
-    .tag {
-      background: #eff6ff;
-      color: #1e40af;
-      border: 1px solid #bfdbfe;
-      padding: 6px 14px;
-      border-radius: 999px;
-      font-size: 0.9rem;
-      font-weight: 500;
-    }
-
-    .pub-list {
-      list-style: none;
-      display: flex;
-      flex-direction: column;
-      gap: 18px;
-    }
-
-    .pub-item {
-      padding: 16px 18px;
-      background: var(--surface);
-      border: 1px solid var(--border);
-      border-radius: 8px;
-    }
-
-    .pub-title {
-      font-weight: 600;
-      font-size: 1.02rem;
-      color: var(--text);
-      display: block;
-      margin-bottom: 4px;
-    }
-
-    .pub-authors {
-      font-size: 0.94rem;
-      color: var(--muted);
-    }
-
-    .pub-venue {
-      font-size: 0.92rem;
-      color: #334155;
-      margin-top: 4px;
-    }
-
-    footer {
-      margin-top: 64px;
-      padding-top: 20px;
-      border-top: 1px solid var(--border);
-      font-size: 0.88rem;
-      color: var(--muted);
-      display: flex;
-      justify-content: space-between;
-      flex-wrap: wrap;
-      gap: 12px;
-    }
-
-    @media (max-width: 640px) {
-      header { flex-direction: column; text-align: center; }
-      .links { justify-content: center; }
-    }
-  </style>
+  <title>Muhammad Yaseen Khan, PharmD | Pharmaceutical Researcher &amp; Medical Writer</title>
+  <meta name="description" content="Official academic and medical writing website of Muhammad Yaseen Khan (PharmD) — Q1 published author in peptide therapeutics, in silico drug discovery, targeted drug delivery, and data-backed healthcare SEO & GEO content." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&family=Newsreader:ital,opsz,wght@0,6..72,500;0,6..72,600;0,6..72,700;1,6..72,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
 </head>
 <body>
+  <header id="site-header"></header>
 
-  <header>
-    <!-- Upload your headshot to this repo as profile.jpg -->
-    <img src="profile.jpg" alt="Muhammad Yaseen Khan" class="avatar" />
-    <div class="header-info">
-      <h1>Muhammad Yaseen Khan</h1>
-      <p class="subtitle">
-        Pharmaceutical Researcher · Qurtuba University of Science &amp; Information Technology
-      </p>
-      <div class="links">
-        <a href="YOUR_GOOGLE_SCHOLAR_URL" target="_blank" rel="noopener">Google Scholar</a>
-        <a href="https://github.com/Muhammad-Yaseen-Khan" target="_blank" rel="noopener">GitHub</a>
-        <a href="YOUR_ORCID_URL" target="_blank" rel="noopener">ORCID</a>
-        <a href="YOUR_LINKEDIN_URL" target="_blank" rel="noopener">LinkedIn</a>
-        <a href="CV.pdf" target="_blank" rel="noopener">Curriculum Vitae (PDF)</a>
-        <a href="mailto:YOUR_EMAIL@qurtuba.edu.pk">Email</a>
+  <main>
+    <!-- Hero Section -->
+    <section class="section" style="padding: 0;">
+      <div class="container hero-grid">
+        <div>
+          <span class="status-pill">
+            <span class="status-dot"></span>
+            PhD Applicant (Fall 2028) &middot; Open to Medical Writing Collaborations
+          </span>
+          <h1>Pharmaceutical Research &amp; Evidence-Based Medical Writing.</h1>
+          <p class="lead" style="margin-top: 16px;">
+            I am <strong>Muhammad Yaseen Khan, PharmD</strong>, a Q1-published pharmaceutical researcher at
+            Qurtuba University of Science &amp; Information Technology and a medical content strategist with
+            5+ years of experience translating complex pharmacology into rigorous clinical, regulatory, and
+            search-optimized scientific publications.
+          </p>
+          <div class="btn-group">
+            <a href="research.html" class="btn btn-primary">Explore Research &amp; Publications</a>
+            <a href="services.html" class="btn btn-secondary">Medical Writing Services</a>
+            <a href="contact.html" class="btn btn-secondary">Get in Touch</a>
+          </div>
+        </div>
+
+        <aside class="hero-card" aria-label="Profile Snapshot">
+          <div class="avatar-wrap">
+            <img
+              src="profile.jpg"
+              alt="Muhammad Yaseen Khan"
+              onerror="this.remove(); this.parentElement.textContent='MYK';"
+            />
+          </div>
+          <h2 style="font-size: 1.35rem; margin-bottom: 4px;">Muhammad Yaseen Khan</h2>
+          <p style="font-size: 0.92rem; color: var(--muted); margin-bottom: 0;">
+            PharmD &middot; Researcher &amp; Medical Writer
+          </p>
+          <ul class="meta-list">
+            <li><span>Institution</span><strong>Qurtuba University</strong></li>
+            <li><span>Location</span><strong>Khyber Pakhtunkhwa, PK</strong></li>
+            <li><span>Research Focus</span><strong>In Silico &middot; TDD &middot; Nano</strong></li>
+            <li><span>Writing Focus</span><strong>Clinical, CSR/CTD, SEO/GEO</strong></li>
+          </ul>
+          <div class="btn-group" style="margin-top: 18px; gap: 8px;">
+            <a data-link="googleScholar" href="#" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">Google Scholar</a>
+            <a data-link="linkedin" href="#" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">LinkedIn</a>
+            <a data-link="github" href="#" target="_blank" rel="noopener" class="btn btn-secondary btn-sm">GitHub</a>
+          </div>
+        </aside>
       </div>
-    </div>
-  </header>
+    </section>
 
-  <section id="about">
-    <h2>About Me</h2>
-    <p>
-      I am a pharmaceutical sciences researcher at Qurtuba University of Science &amp; Information Technology,
-      working at the intersection of <strong>in silico drug discovery</strong>, <strong>targeted drug delivery (TDD)</strong>,
-      and <strong>nanoformulations</strong>. My published work spans therapeutic peptides, oncology pharmacology,
-      and comparative adherence in oral versus injectable therapies.
-    </p>
-    <p>
-      I am preparing applications for <strong>Fall 2028 PhD programs in the United States</strong> in
-      Computational Pharmacology, Pharmaceutical Sciences, or Medicinal Chemistry, and I am actively building
-      open-source computational workflows on GitHub.
-    </p>
-  </section>
+    <!-- Key Credentials Strip -->
+    <section class="section section-muted" style="padding: 40px 0;">
+      <div class="container">
+        <div class="metrics-grid">
+          <div class="metric-box">
+            <div class="metric-value">3</div>
+            <div class="metric-label">Peer-Reviewed Publications (2026)</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-value">Q1</div>
+            <div class="metric-label">Published First Author (<em>Pharmaceuticals</em>)</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-value">5+ Yrs</div>
+            <div class="metric-label">Medical, Clinical &amp; Technical Writing</div>
+          </div>
+          <div class="metric-box">
+            <div class="metric-value">GLP / GMP</div>
+            <div class="metric-label">HPLC &amp; UV-Vis QC Lab Experience</div>
+          </div>
+        </div>
+      </div>
+    </section>
 
-  <section id="research">
-    <h2>Research Interests</h2>
-    <div class="tags">
-      <span class="tag">In Silico Drug Discovery</span>
-      <span class="tag">Targeted Drug Delivery (TDD)</span>
-      <span class="tag">Nanoformulations</span>
-      <span class="tag">Therapeutic Peptides</span>
-      <span class="tag">Computational Pharmacology</span>
-    </div>
-  </section>
+    <!-- Dual Audience Pathways -->
+    <section class="section">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Two Disciplines, One Scientific Standard</span>
+            <h2>How I Work</h2>
+          </div>
+        </div>
 
-  <section id="publications">
-    <h2>Publications</h2>
-    <ul class="pub-list">
-      <li class="pub-item">
-        <a class="pub-title" href="YOUR_PAPER_1_DOI_URL" target="_blank" rel="noopener">
-          Pharmaceutical Peptides: From Synthesis and Mechanistic Pharmacology to Future Biologic Therapeutics
-        </a>
-        <div class="pub-authors"><strong>M. Yaseen Khan</strong>, T. Nawaz, M.S.H. Akash, A. Amin</div>
-        <div class="pub-venue"><em>Pharmaceuticals</em>, 19(6), 811 (2026)</div>
-      </li>
+        <div class="grid-2">
+          <article class="card">
+            <span class="tag tag-navy" style="align-self: flex-start;">For U.S. PhD Faculty &amp; Research Labs</span>
+            <h3 style="font-size: 1.3rem; font-family: var(--font-serif);">Computational Pharmacology &amp; Drug Delivery</h3>
+            <p>
+              My academic research bridges <strong>in silico drug discovery</strong>,
+              <strong>targeted drug delivery (TDD)</strong>, and <strong>nanoformulations</strong>,
+              with 2026 peer-reviewed publications spanning therapeutic peptides, oral versus injectable
+              oncology adherence, and small-molecule cancer toxicodynamics.
+            </p>
+            <div class="tags">
+              <span class="tag">Therapeutic Peptides</span>
+              <span class="tag">In Silico Screening</span>
+              <span class="tag">Nanoformulations</span>
+              <span class="tag">HPLC / UV-Vis QC</span>
+            </div>
+            <div class="card-footer">
+              <a href="research.html" class="btn btn-primary btn-sm">View Publications &amp; Academic Profile &rarr;</a>
+            </div>
+          </article>
 
-      <li class="pub-item">
-        <a class="pub-title" href="YOUR_PAPER_2_DOI_URL" target="_blank" rel="noopener">
-          Oral ADT Adherence and Persistence: A Narrative Review of Indirect Evidence on Relugolix vs. Injectable Therapies
-        </a>
-        <div class="pub-authors"><strong>M.Y. Khan</strong>, I. Khattak, A.A. Ahmad, T. Nawaz</div>
-        <div class="pub-venue"><em>Clinical Genitourinary Cancer</em>, 102726 (2026)</div>
-      </li>
+          <article class="card">
+            <span class="tag tag-teal" style="align-self: flex-start;">For Healthcare Brands, Biotech &amp; Clinics</span>
+            <h3 style="font-size: 1.3rem; font-family: var(--font-serif);">Medical Writing, Regulatory Docs &amp; SEO/GEO</h3>
+            <p>
+              I partner directly with healthcare companies, pharma teams, and digital health publishers to
+              produce accurate clinical articles, <strong>CSR &amp; CTD regulatory documents</strong>, and
+              search-resilient editorial strategies engineered for both Google Search (SEO) and AI answer
+              engines (GEO/AEO).
+            </p>
+            <div class="tags">
+              <span class="tag">Clinical Articles</span>
+              <span class="tag">CSR &amp; CTD</span>
+              <span class="tag">Healthcare SEO</span>
+              <span class="tag">GEO / AEO</span>
+            </div>
+            <div class="card-footer">
+              <a href="services.html" class="btn btn-teal btn-sm">Explore Services &amp; Project Brief Builder &rarr;</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
 
-      <li class="pub-item">
-        <a class="pub-title" href="YOUR_PAPER_3_DOI_URL" target="_blank" rel="noopener">
-          Pathway-specific mechanisms, therapeutic applications, and toxicodynamic profile of acriflavine in cancer: a comprehensive review
-        </a>
-        <div class="pub-authors">T. Nawaz, <strong>M.Y. Khan</strong>, A. Amin</div>
-        <div class="pub-venue"><em>Naunyn-Schmiedeberg's Archives of Pharmacology</em>, 1–21 (2026)</div>
-      </li>
-    </ul>
-  </section>
+    <!-- Selected Publications Preview -->
+    <section class="section section-muted">
+      <div class="container">
+        <div class="section-header">
+          <div>
+            <span class="eyebrow">Peer-Reviewed Research</span>
+            <h2>Selected 2026 Publications</h2>
+          </div>
+          <a href="research.html" class="btn btn-secondary btn-sm">All Publications &amp; Citations &rarr;</a>
+        </div>
 
-  <section id="education">
-    <h2>Education</h2>
-    <p>
-      <strong>Your Degree (e.g., Pharm.D. / M.Phil. in Pharmaceutics)</strong> — Qurtuba University of Science &amp; Information Technology<br />
-      <span style="color: var(--muted); font-size: 0.94rem;">Start Year – Graduation Year</span>
-    </p>
-  </section>
+        <div class="pub-list">
+          <article class="pub-card">
+            <div class="pub-meta-top">
+              <span class="tag tag-navy">First Author</span>
+              <span class="tag tag-teal">Q1 Journal</span>
+              <span class="tag">2026</span>
+            </div>
+            <h3 class="pub-title">Pharmaceutical Peptides: From Synthesis and Mechanistic Pharmacology to Future Biologic Therapeutics</h3>
+            <p class="pub-authors"><strong>M. Yaseen Khan</strong>, T. Nawaz, M.S.H. Akash, A. Amin</p>
+            <p class="pub-journal" style="margin-bottom: 0;"><em>Pharmaceuticals</em>, 19(6), 811 (2026)</p>
+          </article>
 
-  <footer>
-    <span>© 2026 Muhammad Yaseen Khan</span>
-    <span>Hosted on GitHub Pages</span>
-  </footer>
+          <article class="pub-card">
+            <div class="pub-meta-top">
+              <span class="tag tag-navy">First Author</span>
+              <span class="tag">Clinical Oncology</span>
+              <span class="tag">2026</span>
+            </div>
+            <h3 class="pub-title">Oral ADT Adherence and Persistence: A Narrative Review of Indirect Evidence on Relugolix vs. Injectable Therapies</h3>
+            <p class="pub-authors"><strong>M.Y. Khan</strong>, I. Khattak, A.A. Ahmad, T. Nawaz</p>
+            <p class="pub-journal" style="margin-bottom: 0;"><em>Clinical Genitourinary Cancer</em>, 102726 (2026)</p>
+          </article>
 
+          <article class="pub-card">
+            <div class="pub-meta-top">
+              <span class="tag">Co-Author</span>
+              <span class="tag">Cancer Pharmacology</span>
+              <span class="tag">2026</span>
+            </div>
+            <h3 class="pub-title">Pathway-specific mechanisms, therapeutic applications, and toxicodynamic profile of acriflavine in cancer: a comprehensive review</h3>
+            <p class="pub-authors">T. Nawaz, <strong>M.Y. Khan</strong>, A. Amin</p>
+            <p class="pub-journal" style="margin-bottom: 0;"><em>Naunyn-Schmiedeberg's Archives of Pharmacology</em>, 1&ndash;21 (2026)</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom CTA -->
+    <section class="section">
+      <div class="container">
+        <div class="callout" style="display: flex; justify-content: space-between; align-items: center; flex-wrap: wrap; gap: 20px;">
+          <div style="max-width: 620px;">
+            <h2 style="font-size: 1.45rem; margin-bottom: 6px;">Looking to collaborate on research or commission medical content?</h2>
+            <p>Reach out directly for PhD research discussions, manuscript collaborations, or data-backed healthcare writing projects.</p>
+          </div>
+          <div style="display: flex; gap: 10px; flex-wrap: wrap;">
+            <a href="services.html#brief-builder" class="btn btn-primary">Build a Project Brief</a>
+            <a href="contact.html" class="btn btn-secondary">Direct Contact</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer id="site-footer"></footer>
+  <script src="js/components.js"></script>
 </body>
 </html>
